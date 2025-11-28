@@ -1,18 +1,18 @@
-# 🌦️ Weather Forecast Prediction Project
+Weather Forecast Prediction Project
 
-## 📌 Aim of the Project:
+   Aim of the Project:
 To predict future weather conditions such as temperature, humidity and rainfall using machine learning techniques.
 
 ---
 
-## 🧠 Objectives:
+   Objectives:
 - Understand weather data through analysis
 - Train a machine learning model to make predictions
 - Visualize results for better understanding
 
 ---
 
-## 🗂️ Dataset Description:
+   Dataset Description:
 The dataset contains 1000+ rows including features like:
 - Temperature
 - Humidity
@@ -22,7 +22,7 @@ These parameters help in forecasting weather.
 
 ---
 
-## 🔍 Methodology / Steps:
+   Methodology / Steps:
 1️⃣ Data Collection  
 2️⃣ Data Cleaning  
 3️⃣ Exploratory Data Analysis (Graphs & Charts)  
@@ -33,7 +33,7 @@ These parameters help in forecasting weather.
 
 ---
 
-## 🛠️ Technologies Used:
+   Technologies Used:
 | Technology / Library | Purpose |
 |--------------------|---------|
 | Python | Main development |
@@ -45,7 +45,7 @@ These parameters help in forecasting weather.
 
 ---
 
-## 📊 Machine Learning Model:
+   Machine Learning Model:
 We are using **Linear Regression** to predict future weather values.
 
 Model learns:
@@ -55,23 +55,23 @@ Model learns:
 
 ---
 
-## 📝 Conclusion:
+   Conclusion:
 The model successfully predicts weather parameters and can help in planning daily activities and agriculture support.
 
 ---
 
-## 🚀 Future Scope:
+  Future Scope:
 - Use deep learning for higher accuracy
 - Connect to live weather API
 - Build a mobile app for forecast service
 
 ---
 
-## 👩‍💻 Project Files:
+  Project Files:
 | File Name | Description |
 |----------|-------------|
 | weather_forecast.ipynb | Project code |
-| weather_data.csv | Dataset used |
+| weather_data_1000_rows.csv | Dataset used |
 
 ---
 
