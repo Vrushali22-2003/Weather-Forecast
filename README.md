@@ -23,6 +23,7 @@ These parameters help in forecasting weather.
 ---
 
    Methodology / Steps:
+   
 1️⃣ Data Collection  
 2️⃣ Data Cleaning  
 3️⃣ Exploratory Data Analysis (Graphs & Charts)  
@@ -75,5 +76,5 @@ The model successfully predicts weather parameters and can help in planning dail
 
 ---
 
-## 📸 Output:
+  Output:
 Graphs showing temperature trend and predictions
